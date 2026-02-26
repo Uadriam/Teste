@@ -1,0 +1,23 @@
+{
+  "name": "teste",
+  "version": "1.0.0",
+  "description": "Atividade",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/calculadora.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Uadriam/Teste.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Uadriam/Teste/issues"
+  },
+  "homepage": "https://github.com/Uadriam/Teste#readme"
+}
