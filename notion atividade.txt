@@ -1,0 +1,3 @@
+notion atividade:
+
+https://dsmfatec.notion.site/Exerc-cio-Pr-tico-Estrutura-o-de-Pipelines-de-CI-CD-com-GitHub-Actions-93eebda5f14f4036a69e105f40699eb3
